@@ -1,3 +1,4 @@
+
 # Todo App
 
 A simple and user-friendly Todo App built using React.js and JavaScript to manage daily tasks.
@@ -30,37 +31,43 @@ A simple and user-friendly Todo App built using React.js and JavaScript to manag
 ## Screenshots
 
 ### Home Page
-## Screenshots
-
-### Home Page
-![Todo App Home](./screenshots/home.png)
+![Todo App Home](./screenshorts/home.png)
 
 ### Completed Tasks
-![Completed Tasks](./screenshots/completed.png)
+![Completed Tasks](./screenshorts/completed.png)
 
 ### Filter View
-![Todo Filter](./screenshots/active.png)
+![Todo Filter](./screenshorts/active.png)
 
 ## Getting Started
 
 1. Clone the repository:
 
-   `git clone https://github.com/Jayshrifulzele/todo-app.git`
+   ```bash
+   git clone https://github.com/Jayshrifulzele/todo-app.git
+   ```
 
 2. Navigate to the project folder:
 
-   `cd todo-app`
+   ```bash
+   cd todo-app
+   ```
 
 3. Install dependencies:
 
-   `npm install`
+   ```bash
+   npm install
+   ```
 
 4. Start the development server:
 
-   `npm run dev`
+   ```bash
+   npm run dev
+   ```
 
 ## Author
 
-Jayshri Fulzele
+**Jayshri Fulzele**
 
-GitHub: https://github.com/Jayshrifulzele
+GitHub: [Jayshrifulzele](https://github.com/Jayshrifulzele)
+
