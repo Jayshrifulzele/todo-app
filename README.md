@@ -1,38 +1,31 @@
-# React Todo App
+# Todo App
 
-A todo app built with React and Vite.
+A simple and user-friendly Todo App built using React.js and JavaScript to manage daily tasks.
 
 ## Features
-- Add, edit and delete tasks
-- Mark tasks as completed
-- Filter: All / Active / Completed
-- Task counter and "Clear completed"
-- Tasks are saved in localStorage
-- Mobile-friendly layout
 
-## Run it
-Install Node.js (a current LTS version), then:
+- Add new tasks
+- Organize and view tasks in a list
+- Filter tasks
+- Save tasks using LocalStorage
+- Simple and clean user interface
 
-    npm install
-    npm run dev
+## Technologies Used
 
-Open the link shown in the terminal (usually http://localhost:5173).
+- React.js
+- JavaScript
+- HTML
+- CSS
+- Vite
 
-## Folder structure
-    src/
-      main.jsx                  starts the app
-      App.jsx                   state and todo functions
-      index.css                 styles
-      components/TodoForm.jsx   add a task
-      components/TodoFilter.jsx filter buttons
-      components/TodoList.jsx   list of tasks
-      components/TodoItem.jsx   one task (check, edit, delete)
-      hooks/useLocalStorage.js  saves tasks in the browser
+## React Concepts Used
 
-## React concepts used
-Components, props, useState, useEffect, a custom hook, controlled forms,
-list rendering with keys, and conditional rendering.
-
+- Components and Props
+- useState and useEffect
+- Custom Hook
+- Controlled Forms
+- List Rendering with Keys
+- Conditional Rendering
 
 ## Screenshots
 
@@ -44,3 +37,27 @@ list rendering with keys, and conditional rendering.
 
 ### Filter View
 ![Todo Filter](./screenshots/active.png)
+
+## Getting Started
+
+1. Clone the repository:
+
+   `git clone https://github.com/Jayshrifulzele/todo-app.git`
+
+2. Navigate to the project folder:
+
+   `cd todo-app`
+
+3. Install dependencies:
+
+   `npm install`
+
+4. Start the development server:
+
+   `npm run dev`
+
+## Author
+
+Jayshri Fulzele
+
+GitHub: https://github.com/Jayshrifulzele
