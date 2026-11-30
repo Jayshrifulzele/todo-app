@@ -32,3 +32,15 @@ Open the link shown in the terminal (usually http://localhost:5173).
 ## React concepts used
 Components, props, useState, useEffect, a custom hook, controlled forms,
 list rendering with keys, and conditional rendering.
+
+
+## Screenshots
+
+### Home Page
+![Todo App Home](./screenshots/home.png)
+
+### Completed Tasks
+![Completed Tasks](./screenshots/completed.png)
+
+### Filter View
+![Todo Filter](./screenshots/active.png)
