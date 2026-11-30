@@ -30,6 +30,9 @@ A simple and user-friendly Todo App built using React.js and JavaScript to manag
 ## Screenshots
 
 ### Home Page
+## Screenshots
+
+### Home Page
 ![Todo App Home](./screenshots/home.png)
 
 ### Completed Tasks
